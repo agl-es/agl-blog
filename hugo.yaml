@@ -2,6 +2,8 @@ baseURL: "https://tu-dominio.dev/"
 locale: "es"
 theme: "hugo-PaperMod"
 title: "agl-blog"
+defaultContentLanguage: es
+defaultContentLanguageInSubdir: true
 
 params:
   author: "Aarón Groizar López"
@@ -25,8 +27,7 @@ params:
     text: "agl-blog"
   #Quizas lo uso en un futuro, permite dar al siguiente post al finalizar la lectura
   #ShowPostNavLinks: true
-  defaultContentLanguage: es
-  defaultContentLanguageInSubdir: true
+
   # Para configurar los enlaces presentes en la home page
   socialIcons:
     - name: "linkedin"
