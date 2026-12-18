@@ -1,0 +1,343 @@
+
+/* ============================================
+   HUGO PAPERMOD
+   CYBER / SYSADMIN PURPLE THEME
+   And before you ask. This part is vibe-coded, I only selected the colour palette
+   ============================================ */
+
+
+/* --------------------------------------------
+   1. LIGHT MODE (DEFAULT)
+   -------------------------------------------- */
+
+:root {
+    color-scheme: light;
+
+    --theme: #FAF5FF;
+    --entry: #FFFFFF;
+
+    --primary: #3B0764;
+    --secondary: #725D85;
+    --tertiary: #E9DDF7;
+    --content: #3B0764;
+
+    --border: #E9DDF7;
+    --code-block-bg: #F3EAFB;
+    --code-bg: #F3EAFB;
+
+    --cyber-card: #FFFFFF;
+    --cyber-bg: #FAF5FF;
+    --cyber-accent: #7C3AED;
+    --cyber-text: #3B0764;
+    --cyber-soft: #EDE3FF;
+}
+
+
+/* --------------------------------------------
+   2. DARK MODE
+   -------------------------------------------- */
+
+:root[data-theme="dark"],
+html.dark {
+    color-scheme: dark;
+
+    --theme: #0b0516;
+    --entry: #1A102F;
+
+    --primary: #F5F3FF;
+    --secondary: #B8AFCB;
+    --tertiary: #38264F;
+    --content: #F5F3FF;
+
+    --border: #38264F;
+    --code-block-bg: #1A102F;
+    --code-bg: #1A102F;
+
+    --cyber-card: #1A102F;
+    --cyber-bg: #0b0516;
+    --cyber-accent: #A78BFA;
+    --cyber-text: #F5F3FF;
+    --cyber-soft: #302047;
+}
+
+
+/* --------------------------------------------
+   3. AUTOMATIC DARK MODE
+   -------------------------------------------- */
+
+@media (prefers-color-scheme: dark) {
+    :root[data-theme="auto"] {
+        color-scheme: dark;
+
+        --theme: #0b0516;
+        --entry: #1A102F;
+
+        --primary: #F5F3FF;
+        --secondary: #B8AFCB;
+        --tertiary: #38264F;
+        --content: #F5F3FF;
+
+        --border: #38264F;
+        --code-block-bg: #1A102F;
+        --code-bg: #1A102F;
+
+        --cyber-card: #1A102F;
+        --cyber-bg: #0b0516;
+        --cyber-accent: #A78BFA;
+        --cyber-text: #F5F3FF;
+        --cyber-soft: #302047;
+    }
+}
+
+
+/* --------------------------------------------
+   4. GENERAL BACKGROUNDS
+   -------------------------------------------- */
+
+html,
+body {
+    background-color: var(--cyber-bg);
+    color: var(--cyber-text);
+}
+
+.main {
+    background-color: transparent;
+}
+
+
+/* --------------------------------------------
+   5. HEADER
+   -------------------------------------------- */
+
+.header {
+    background-color: var(--cyber-bg);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo a {
+    color: var(--cyber-text);
+    font-weight: 750;
+}
+
+#menu a:hover,
+#menu .active {
+    color: var(--cyber-accent);
+}
+
+
+/* --------------------------------------------
+   6. POSTS
+   -------------------------------------------- */
+
+.post-entry {
+    background: var(--cyber-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 18px;
+
+    transition: border-color .2s ease,
+                transform .2s ease;
+}
+
+.post-entry:hover {
+    border-color: var(--cyber-accent);
+    transform: translateY(-3px);
+}
+
+.post-title,
+.entry-header h2 {
+    color: var(--cyber-text);
+}
+
+.post-content {
+    color: var(--cyber-text);
+}
+
+
+/* --------------------------------------------
+   7. LINKS
+   -------------------------------------------- */
+
+.post-content a {
+    color: var(--cyber-accent);
+    text-decoration: none;
+    text-underline-offset: 4px;
+}
+
+.post-content a:hover {
+    text-decoration: underline;
+}
+
+
+/* --------------------------------------------
+   8. HEADINGS
+   -------------------------------------------- */
+
+.post-content h2 {
+    border-left: 3px solid var(--cyber-accent);
+    padding-left: 12px;
+    margin-top: 2.5rem;
+}
+
+.post-content h2,
+.post-content h3,
+.post-content h4 {
+    color: var(--cyber-text);
+}
+
+
+/* --------------------------------------------
+   9. CODE
+   -------------------------------------------- */
+
+.post-content pre,
+div.highlight pre {
+    background: var(--code-block-bg) !important;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    overflow-x: auto;
+}
+
+.post-content :not(pre) > code {
+    color: var(--cyber-accent);
+    background: var(--cyber-soft);
+    padding: 3px 6px;
+    border-radius: 5px;
+}
+
+
+/* --------------------------------------------
+   10. TABLE OF CONTENTS
+   -------------------------------------------- */
+
+.toc {
+    background: var(--cyber-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.toc a:hover {
+    color: var(--cyber-accent);
+}
+
+
+/* --------------------------------------------
+   11. TABLES
+   -------------------------------------------- */
+
+.post-content table th {
+    background: var(--cyber-soft);
+    color: var(--cyber-text);
+}
+
+.post-content table td {
+    background: var(--cyber-card);
+    color: var(--cyber-text);
+}
+
+.post-content table th,
+.post-content table td {
+    border: 1px solid var(--border);
+}
+
+
+/* --------------------------------------------
+   12. BLOCKQUOTES
+   -------------------------------------------- */
+
+.post-content blockquote {
+    background: var(--cyber-soft);
+    border-inline-start: 4px solid var(--cyber-accent);
+    border-radius: 0 8px 8px 0;
+}
+
+
+/* --------------------------------------------
+   13. TAGS
+   -------------------------------------------- */
+
+.post-tags a {
+    border: 1px solid var(--cyber-accent);
+    border-radius: 6px;
+    transition: background .2s ease;
+}
+
+.post-tags a:hover {
+    background: var(--cyber-accent);
+    color: white;
+}
+
+
+/* --------------------------------------------
+   14. FOOTER
+   -------------------------------------------- */
+
+.footer {
+    border-top: 1px solid var(--border);
+}
+
+
+/* --------------------------------------------
+   15. IMAGES
+   -------------------------------------------- */
+
+.post-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+/* --------------------------------------------
+   16. RESPONSIVE
+   -------------------------------------------- */
+
+@media (max-width: 768px) {
+
+    .main {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .post-title {
+        font-size: 1.7rem;
+    }
+
+    .post-content {
+        font-size: 1rem;
+        line-height: 1.75;
+        overflow-wrap: break-word;
+    }
+
+    .post-entry {
+        padding: 16px;
+    }
+
+    .post-entry:hover {
+        transform: none;
+    }
+
+    .post-content pre {
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        font-size: .85rem;
+    }
+
+    .post-content table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}

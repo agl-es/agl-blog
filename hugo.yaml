@@ -1,0 +1,132 @@
+baseURL: "https://tu-dominio.dev/"
+locale: "es"
+theme: "hugo-PaperMod"
+title: "agl-blog"
+
+params:
+  author: "Aarón Groizar López"
+  # Makes it able to index the page 
+  enableRobotsTXT: true
+  #Permite el mostrar el contenido en las RRSS
+  ShowFullTextinRSS: true
+  # Por defecto muestra el tema oscuro
+  defaultTheme: "dark"
+  # Muestra el tiempo de lectura en los posts
+  ShowReadingTime: true
+  # Boton a la derecha del codigo para copy paste
+  ShowCodeCopyButtons: true
+  # Indice, parte superior
+  ShowToc: true
+  # Muestra la barra de navegación de post en la parte superior (Tree style)
+  ShowBreadCrumbs: true
+  # Botones para compartir abajo
+  ShowShareButtons: true
+  label:
+    text: "agl-blog"
+  #Quizas lo uso en un futuro, permite dar al siguiente post al finalizar la lectura
+  #ShowPostNavLinks: true
+  defaultContentLanguage: es
+  defaultContentLanguageInSubdir: true
+  # Para configurar los enlaces presentes en la home page
+  socialIcons:
+    - name: "linkedin"
+      url: "https://www.linkedin.com/in/aar%C3%B3n-groizar-l%C3%B3pez/"
+    - name: "github"
+      url: "https://github.com/agl-es"
+
+# Genera las tags
+taxonomies:
+  tag: tags
+
+
+languages:
+
+  es:
+    title: "agl-blog"
+    locale: es-ES
+    label: Español
+    weight: 1
+    contentDir: content/
+
+    params:
+      # El texto que aparece en la homepage
+      homeInfoParams:
+        Title: "¡Bienvenid@ a mi blog personal!"
+        Content: "Aquí encontraras distintas guías o opiniones sobre IT."
+      # Permite sugerir un cambio en el post
+      editPost:
+        URL: "https://github.com/agl-es/agl-blog/issues"
+        Text: "Sugerir un cambio" 
+        appendFilePath: false # to append file path to Edit link
+    # Botones del menú
+    menu:
+      main:
+        - identifier: home
+          name: Inicio
+          url: /es/
+          weight: 10
+
+        - identifier: tags
+          name: Etiquetas
+          url: /es/tags/
+          weight: 20
+
+        - identifier: archives
+          name: Archivo
+          url: /es/archives/
+          weight: 30
+
+        - identifier: search
+          name: Buscar
+          url: /es/search/
+          weight: 40
+
+        - identifier: about
+          name: Sobre mí
+          url: /es/about/
+          weight: 50
+
+  en:
+    title: "agl-blog"
+    locale: en-US
+    label: English
+    weight: 2
+    contentDir: content/
+
+    params:
+      # Info showed in the ome page
+      homeInfoParams:
+        Title: "Welcome to my personal blog!"
+        Content: "Here you can find guides or opinions about IT."
+      # Permite sugerir un cambio en el post
+      editPost:
+        URL: "https://github.com/agl-es/agl-blog/issues"
+        Text: "Suggest a change"
+        appendFilePath: false # to append file path to Edit link
+
+    menu:
+      main:
+        - identifier: home
+          name: Home
+          url: /en/
+          weight: 10
+
+        - identifier: tags
+          name: Tags
+          url: /en/tags/
+          weight: 20
+
+        - identifier: archives
+          name: Archives
+          url: /en/archives/
+          weight: 30
+
+        - identifier: search
+          name: Search
+          url: /en/search/
+          weight: 40
+
+        - identifier: about
+          name: About me
+          url: /en/about/
+          weight: 50

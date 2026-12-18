@@ -1,0 +1,22 @@
+
+{{- $currentPage := . -}}
+{{- $translations := $currentPage.Translations -}}
+
+<div class="language-switcher">
+    {{- range site.Languages -}}
+        {{- $lang := . -}}
+        {{- $targetURL := printf "/%s/" $lang.Lang -}}
+
+        {{- range $translations -}}
+            {{- if eq .Language.Lang $lang.Lang -}}
+                {{- $targetURL = .RelPermalink -}}
+            {{- end -}}
+        {{- end -}}
+
+        <a href="{{ $targetURL }}"
+           hreflang="{{ $lang.Lang }}"
+           class="{{ if eq $currentPage.Language.Lang $lang.Lang }}active{{ end }}">
+            {{ upper $lang.Lang }}
+        </a>
+    {{- end -}}
+</div>
