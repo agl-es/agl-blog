@@ -53,7 +53,7 @@ languages:
       # El texto que aparece en la homepage
       homeInfoParams:
         Title: "¡Bienvenid@ a mi blog personal!"
-        Content: "Aquí encontraras distintas guías o opiniones sobre IT."
+        Content: "Aquí encontrarás distintas guías u opiniones sobre IT."
       # Permite sugerir un cambio en el post
       editPost:
         URL: "https://github.com/agl-es/agl-blog/issues"
@@ -68,7 +68,7 @@ languages:
           weight: 10
 
         - identifier: tags
-          name: Etiquetas
+          name: Categorías
           url: /es/tags/
           weight: 20
 
@@ -113,7 +113,7 @@ languages:
           weight: 10
 
         - identifier: tags
-          name: Tags
+          name: Categories
           url: /en/tags/
           weight: 20
 

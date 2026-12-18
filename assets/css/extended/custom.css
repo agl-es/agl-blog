@@ -341,3 +341,15 @@ div.highlight pre {
         animation: none !important;
     }
 }
+
+.share-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.share-buttons .share-label {
+    display: inline-block;
+    font-weight: 600;
+    margin-right: 5px;
+}
